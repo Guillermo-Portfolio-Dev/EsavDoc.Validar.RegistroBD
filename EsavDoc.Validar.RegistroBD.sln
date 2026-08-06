@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35826.135
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EsavDoc.Validar.RegistroBD", "EsavDoc.Validar.RegistroBD\EsavDoc.Validar.RegistroBD.csproj", "{8A4E7174-D7AE-4DF3-8BB3-F827F27289C2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EsavDoc.Validar.BD.Be", "EsavDoc.Validar.BD.Be\EsavDoc.Validar.BD.Be.csproj", "{A47DC345-598D-41DF-8923-04865B748020}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EsavDocValidar.BD.Br", "EsavDocValidar.BD.Br\EsavDocValidar.BD.Br.csproj", "{CD1F7714-1EF0-495B-9C7F-0A059A91A831}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EsavDocValidar.BD.Da", "EsavDocValidar.BD.Da\EsavDocValidar.BD.Da.csproj", "{2760A324-B8BB-46E4-8DB3-A30ECF98F6B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A4E7174-D7AE-4DF3-8BB3-F827F27289C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A4E7174-D7AE-4DF3-8BB3-F827F27289C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A4E7174-D7AE-4DF3-8BB3-F827F27289C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A4E7174-D7AE-4DF3-8BB3-F827F27289C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A47DC345-598D-41DF-8923-04865B748020}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A47DC345-598D-41DF-8923-04865B748020}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A47DC345-598D-41DF-8923-04865B748020}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A47DC345-598D-41DF-8923-04865B748020}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD1F7714-1EF0-495B-9C7F-0A059A91A831}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD1F7714-1EF0-495B-9C7F-0A059A91A831}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD1F7714-1EF0-495B-9C7F-0A059A91A831}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD1F7714-1EF0-495B-9C7F-0A059A91A831}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2760A324-B8BB-46E4-8DB3-A30ECF98F6B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2760A324-B8BB-46E4-8DB3-A30ECF98F6B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2760A324-B8BB-46E4-8DB3-A30ECF98F6B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2760A324-B8BB-46E4-8DB3-A30ECF98F6B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {77569F0C-8904-4CC5-93FF-D149B6BD1D47}
+	EndGlobalSection
+EndGlobal
